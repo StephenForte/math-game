@@ -22,6 +22,6 @@
   "homepage": "https://github.com/StephenForte/math-game#readme",
   "devDependencies": {
     "jsdom": "^29.1.1",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   }
 }
